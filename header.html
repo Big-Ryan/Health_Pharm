@@ -1,0 +1,28 @@
+<!-- Header -->
+<header class="bg-green-600 text-white py-4">
+    <div class="container mx-auto flex justify-between items-center">
+        <!-- Logo et Nom de l'application -->
+        <div>
+            <h1 class="text-xl font-bold">HealthPharm</h1>
+            <p class="text-sm">Votre solution de gestion de pharmacie</p>
+        </div>
+        <!-- Menu pour les liens de navigation -->
+        <nav class="hidden md:flex space-x-4">
+            <a href="home.php#acceuil" class="text-white hover:text-green-300"> Acceuil </a>
+            <a href="menu.php" class="text-white hover:text-green-300"> Menu </a>
+            <a href="home.php#nos-services" class="text-white hover:text-green-300">Nos services</a>
+            <a href="home.php#contactez-nous" class="text-white hover:text-green-300">Nous contacter</a>
+            <a id="logout-btn1" href="index.php" class="bg-green-700 text-white py-2 px-4 rounded-md hover:bg-red-900 transition duration-300">
+                Déconnexion
+            </a>
+        </nav>
+        <!-- Menu pour mobile -->
+        <div class="md:hidden">
+            <button id="mobile-menu-toggle" class="text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+</header>
